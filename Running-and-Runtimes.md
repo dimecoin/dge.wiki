@@ -1,6 +1,6 @@
 ## General
 
-Both DJGPP and Open Watcom required special runtime files to work properly.
+Programs built with DJGPP or Open Watcom required special runtime files to work properly.  Turbo C does not.
 
 Please see `loader.bat` for general idea on how to launch.
 
