@@ -1,6 +1,6 @@
 ## General
 
-Please see `Makefile` for DJGPP and OpenWatcom build process.  See `buildtcc.bat` for Turbo C.  
+Please see `Makefile` for DJGPP and OpenWatcom build process.  
 
 ### DJGPP
 
@@ -13,6 +13,8 @@ Compiler Download Link : http://openwatcom.org/
 ### Turbo C
 
 Compiler Download Link : https://turboc.codeplex.com/
+
+See `buildtcc.bat` for hints on how to compile.
 
 (**NOTE:** currently Turbo C build is broken due to libkb compilation issues)
 
